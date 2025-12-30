@@ -1,0 +1,3 @@
+config EXAMPLES_EPDM
+	tristate "EPDM magnetometer reader"
+	default n
